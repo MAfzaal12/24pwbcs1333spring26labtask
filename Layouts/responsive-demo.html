@@ -1,0 +1,111 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout Demo</title>
+    <style>
+    /* Base Styles */
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f4f8;
+    color: #111;
+    }
+
+    /* Header */
+    header {
+    background-color: #1a73e8;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    }
+
+    header h1 {
+    margin: 0;
+    font-size: 28px;
+    }
+
+    /* Content Section */
+    .content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    }
+
+    /* Boxes */
+    .box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .box h3 {
+    color: #023047;
+    margin-top: 0;
+    }
+
+    .box p {
+    color: #555;
+    }
+
+    .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Footer */
+    footer {
+    background-color: #023047;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 500px) {
+    header h1 {
+        font-size: 22px;
+    }
+    .content {
+        padding: 20px;
+        gap: 15px;
+    }
+    .box {
+        padding: 15px;
+    }
+    }
+    </style>
+    </head>
+    <body>
+
+    <header>
+    <h1>Responsive Design Demo</h1>
+    </header>
+
+    <section class="content">
+    <div class="box">
+        <h3>Box 1</h3>
+        <p>Responsive element</p>
+    </div>
+    <div class="box">
+        <h3>Box 2</h3>
+        <p>Responsive element</p>
+    </div>
+    <div class="box">
+        <h3>Box 3</h3>
+        <p>Responsive element</p>
+    </div>
+    </section>
+
+    <footer>
+    <p>Responsive Layout Footer</p>
+    </footer>
+
+    </body>
+    </html>

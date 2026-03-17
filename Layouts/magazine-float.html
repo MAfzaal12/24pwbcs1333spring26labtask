@@ -1,0 +1,104 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazine Layout</title>
+    <style>
+    /* Base Styles */
+    body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f0f4f8;
+    color: #111;
+    }
+
+    /* Headings */
+    h1 {
+    text-align: center;
+    color: #023047;
+    margin-bottom: 40px;
+    }
+
+    /* Grid Container for Featured Section */
+    .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+    }
+
+    /* Grid Items */
+    .grid-item {
+    background-color: #1a73e8;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Float Articles */
+    .float-left,
+    .float-right {
+    width: 48%;
+    padding: 20px;
+    background: #ffffff;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .float-left {
+    float: left;
+    }
+
+    .float-right {
+    float: right;
+    }
+
+    /* Clearfix */
+    .clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    .float-left,
+    .float-right {
+        float: none;
+        width: 100%;
+    }
+    }
+    </style>
+    </head>
+    <body>
+
+    <h1>Magazine Layout</h1>
+
+    <!-- Featured Section using Grid -->
+    <div class="grid-container">
+    <div class="grid-item">Feature 1</div>
+    <div class="grid-item">Feature 2</div>
+    <div class="grid-item">Feature 3</div>
+    </div>
+
+    <!-- Multi-column Articles using Floats -->
+    <div class="clearfix">
+    <div class="float-left">Article 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel magna vitae ligula vulputate tempor.</div>
+    <div class="float-right">Article 2: Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</div>
+    </div>
+
+    </body>
+    </html>

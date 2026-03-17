@@ -1,0 +1,136 @@
+        <!DOCTYPE html>
+        <html lang="en">
+
+        <head>
+            
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CSS Layout Lab 05 & 06</title>
+        <style>
+    /* Base Styles */
+    body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f0f4f8;
+    color: #111;
+    }
+
+    h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #023047;
+    font-size: 36px;
+    }
+
+    /* Container Grid */
+    .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    }
+
+    /* Section Styles */
+    .section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Lists */
+    ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    li {
+    margin: 12px 0;
+    }
+
+    /* Links */
+    a {
+    text-decoration: none;
+    color: #1a73e8;
+    font-size: 18px;
+    transition: color 0.2s, transform 0.2s;
+    }
+
+    a:hover {
+    color: #0b59d5;
+    transform: translateX(5px);
+    }
+
+    /* Headings */
+    h2 {
+    color: #0077b6;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #1a73e8;
+    padding-bottom: 5px;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 768px) {
+    body {
+        margin: 20px;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    .section {
+        padding: 20px;
+    }
+    a {
+        font-size: 16px;
+    }
+    }
+    </style>
+
+        </head>
+
+        <body>
+
+
+        <h1>CSS Layout Techniques & Responsive Design</h1>
+
+        <div class="container">
+
+        <div class="section">
+            <h2>Exercises</h2>
+            <ul>
+            <li><a href="/Exercises/display-exercises.html">Display Exercises</a></li>
+            <li><a href="/Exercises/float-exercises.html">Float Exercises</a></li>
+            <li><a href="/Exercises/position-exercises.html">Position Exercises</a></li>
+            <li><a href="/Exercises/flexbox-exercises.html">Flexbox Exercises</a></li>
+            <li><a href="/Exercises/grid-exercises.html">Grid Exercises</a></li>
+            <li><a href="/Exercises/media-query-exercises.html">Media Query Exercises</a></li>
+            <li><a href="/Exercises/responsive images-exercise.html">Responsive Images</a></li>
+            <li><a href="/Exercises/dark mode.html">Dark Mode</a></li>
+            <li><a href="/Exercises/Print.html">Print Style</a></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Layouts</h2>
+            <ul>
+            <li><a href="/Layouts/magazine-float.html">Magazine Layout</a></li>
+            <li><a href="/Layouts/dashboard-grid.html">Dashboard Layout</a></li>
+            <li><a href="/Layouts/photo gallary.html">Photo Gallery</a></li>
+            <li><a href="/Layouts/ecommerce-grid.html">Ecommerce Grid</a></li>
+            <li><a href="/Layouts/flexbox form.html">Flexbox Form</a></li>
+            <li><a href="/Layouts/responsive table.html">Responsive Table</a></li>
+            <li><a href="/Layouts/portfolio-mixed.html">Portfolio Layout</a></li>
+            <li><a href="/Layouts/holy grail.html">Holy Grail Layout</a></li>
+            <li><a href="/Layouts/responsive-demo.html">Responsive Demo</a></li>
+            </ul>
+        </div>
+
+        </div>
+
+        </body>
+        </html>

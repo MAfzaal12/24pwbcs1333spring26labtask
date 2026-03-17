@@ -1,0 +1,67 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print Styles Example</title>
+    <style>
+    /* Screen styles */
+    body {
+        background-color: #f0f0f0;
+        color: #111111;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    header, footer, nav {
+        background-color: #8ecae6;
+        padding: 10px;
+        text-align: center;
+    }
+
+    main {
+        background-color: #ffffff;
+        padding: 20px;
+        margin: 10px 0;
+    }
+
+    /* Print styles */
+    @media print {
+        body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        font-size: 12pt;
+        }
+
+        header, footer, nav {
+        display: none; /* hide header, footer, nav when printing */
+        }
+
+        main {
+        margin: 0;
+        padding: 0;
+        }
+    }
+    </style>
+    </head>
+    <body>
+
+    <header>
+    <h1>Website Header</h1>
+    </header>
+
+    <nav>
+    <p>Navigation Links</p>
+    </nav>
+
+    <main>
+    <h2>Main Content</h2>
+    <p>This page is styled differently when printed. Header, footer, and navigation are hidden, and the background becomes white for better print readability.</p>
+    </main>
+
+    <footer>
+    <p>Website Footer</p>
+    </footer>
+
+    </body>
+    </html>

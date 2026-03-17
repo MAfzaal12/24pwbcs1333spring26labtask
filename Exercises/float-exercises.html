@@ -1,0 +1,23 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float Exercises</title>
+    <style>
+    .float-left { float: left; width: 45%; margin: 10px; background: #ffb703; padding:10px; }
+    .float-right { float: right; width: 45%; margin: 10px; background: #fb8500; padding:10px; }
+    .clearfix::after { content:""; display: table; clear: both; }
+    @media(max-width:768px) {
+        .float-left, .float-right { float: none; width: 100%; }
+    }
+    </style>
+    </head>
+    <body>
+    <h2>Float Exercises</h2>
+    <div class="float-left">Left Column</div>
+    <div class="float-right">Right Column</div>
+    <div class="clearfix"></div>
+    <p>Responsive floats collapse into single column on mobile.</p>
+    </body>
+    </html>

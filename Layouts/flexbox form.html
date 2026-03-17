@@ -1,0 +1,95 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Form</title>
+    <style>
+    /* Base Body Styles */
+    body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    margin: 40px;
+    color: #111;
+    }
+
+    /* Form Container using Flexbox */
+    .flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto; /* Center the form */
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: box-shadow 0.2s;
+    }
+
+    .flex-container:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Inputs and Textarea */
+    .flex-container input,
+    .flex-container textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+    }
+
+    .flex-container input:focus,
+    .flex-container textarea:focus {
+    border-color: #1a73e8;
+    outline: none;
+    }
+
+    /* Button */
+    .flex-container button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1a73e8;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .flex-container button:hover {
+    background-color: #0b59d5;
+    transform: translateY(-2px);
+    }
+
+    /* Responsive for smaller screens */
+    @media (max-width: 500px) {
+    body {
+        margin: 20px;
+    }
+    .flex-container {
+        padding: 20px;
+    }
+    .flex-container button {
+        font-size: 16px;
+    }
+    }
+    </style>
+    </head>
+    <body>
+
+    <h1 style="text-align:center; color:#023047;">Contact Form</h1>
+
+    <div class="flex-container">
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message" rows="5"></textarea>
+    <button>Submit</button>
+    </div>
+
+    </body>
+    </html>

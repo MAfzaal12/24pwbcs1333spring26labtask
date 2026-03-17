@@ -1,0 +1,61 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Example</title>
+    <style>
+    /* Light theme (default) */
+    body {
+        background-color: #ffffff;
+        color: #111111;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    header, footer {
+        background-color: #8ecae6;
+        padding: 10px;
+        text-align: center;
+    }
+
+    main {
+        background-color: #f1faee;
+        padding: 20px;
+        margin: 10px 0;
+    }
+
+    /* Dark mode */
+    @media (prefers-color-scheme: dark) {
+        body {
+        background-color: #111111;
+        color: #eeeeee;
+        }
+        header, footer {
+        background-color: #333333;
+        color: #ffffff;
+        }
+        main {
+        background-color: #1a1a1a;
+        color: #ffffff;
+        }
+    }
+    </style>
+    </head>
+    <body>
+
+    <header>
+    <h1>Website Header</h1>
+    </header>
+
+    <main>
+    <h2>Main Content</h2>
+    <p>This page will automatically switch to dark mode if the user prefers it.</p>
+    </main>
+
+    <footer>
+    <p>Website Footer</p>
+    </footer>
+
+    </body>
+    </html>
